@@ -1,9 +1,12 @@
-// FUP para multiplicar dois numeros
+//fup para multiplicar dois numeros
+// o prompt serve para batata....
+const num = prompt("digite um numero:")
+const num2 = prompt("digite outro")
 
-const num = 10
-const num2 = 2
 
-const resultado = num * num2
+const resultado = num*num2
+
 
 alert('multiplicar dois numeros:')
-console.log('multiplicar '+num+' por num2')
+alert('multiplicar '+num+ ' por '+num2)
+alert(resultado)

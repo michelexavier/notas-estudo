@@ -1,9 +1,12 @@
 //fup para dividir dois numeros
-const num = 10
-const num2 = 2
+// o prompt serve para batata....
+const num = prompt("digite um numero:")
+const num2 = prompt("digite outro")
 
 
 const resultado = num/num2
-console.log('dividindo dois numeros:')
-console.log('dividindo '+num+ ' por '+num2)
-console.log(resultado)
+
+
+alert('dividindo dois numeros:')
+alert('dividindo '+num+ ' por '+num2)
+alert(resultado)
