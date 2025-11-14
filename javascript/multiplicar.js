@@ -5,5 +5,5 @@ const num2 = 2
 
 const resultado = num * num2
 
-console.log('multiplicar dois numeros:')
+alert('multiplicar dois numeros:')
 console.log('multiplicar '+num+' por num2')
